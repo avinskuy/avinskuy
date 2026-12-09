@@ -16,9 +16,9 @@
 
 ---
 
-## $ whoami
+## $ who am i?
 
-<pre><code>&gt; whoami
+<pre><code>&gt; who am i?
 avinskuy
 
 &gt; focus
